@@ -37,8 +37,8 @@ Texture coordinates can be attached to an outgoing Speckle object by flattening 
 
 A `material` tag can be specified the same way. 
 
-![Material tags in Rhino / Grasshopper](https://github.com/speckleworks/SpeckleBlender/wiki/img/sb_material_tags_example.PNG)
+![Material tags in Rhino / Grasshopper](https://github.com/speckleworks/SpeckleBlender/blob/master/wiki/img/sb_material_tags_example.PNG)
 
 SpeckleBlender will look for a `material` tag with a `name` sub-tag in the incoming Speckle object. If found, it will look for a corresponding material with the same name in the Blender scene and create one if it doesn't find it. This material will be assigned to the incoming Speckle object.
 
-![Material linking in Blender](https://github.com/speckleworks/SpeckleBlender/wiki/img/sb_render_example.PNG)
+![Material linking in Blender](https://github.com/speckleworks/SpeckleBlender/blob/master/wiki/img/sb_render_example.PNG)
