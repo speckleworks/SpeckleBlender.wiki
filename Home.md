@@ -33,7 +33,7 @@ Usage is fairly simple, but for now is with a couple caveats:
 ### Transferring texture coordinates and material from Rhino to Blender
 This example is useful for quickly getting UV mapped geometry from Rhino to Blender with automatic material assignment.
 
-Texture coordinates can be attached to an outgoing Speckle object by flattening the coordinates into a space-separated string of values, and base64-encoded. Once attached to a `texture_coordinates` tag, they will be parsed by Blender into UV coordinates.
+Texture coordinates can be attached to an outgoing Speckle object by flattening the coordinates into a space-separated string of values, and converting it to a Base64-encoded string. Once attached to a `texture_coordinates` tag, they will be parsed by Blender into UV coordinates.
 
 A `material` tag can be specified the same way. 
 
