@@ -1,4 +1,4 @@
-### SpeckleBlender Wiki
+# SpeckleBlender Wiki
 
 ## About
 Gut-wrenching prose goes here.
@@ -7,7 +7,7 @@ Gut-wrenching prose goes here.
 
 ## Examples
 
-# Transferring texture coordinates and material from Rhino to Blender
+### Transferring texture coordinates and material from Rhino to Blender
 This example is useful for quickly getting UV mapped geometry from Rhino to Blender with automatic material assignment.
 
 Texture coordinates can be attached to an outgoing Speckle object by flattening the coordinates into a space-separated string of values, and base64-encoded. Once attached to a `texture_coordinates` tag, they will be parsed by Blender into UV coordinates.
